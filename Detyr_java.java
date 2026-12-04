@@ -1,16 +1,24 @@
-public class Detyr_java{
+public class Main{
+    public static int mbledhja (int nr){
+        int shuma = 0;
+        while (nr > 0){
+            int shifra = nr % 10;
+            shuma = shuma + shifra;
+
+            System.out.println("Shifra eshte: " + shifra);
+            System.out.println("Shuma aktuale eshte: " + shuma);
+
+            nr = nr / 10;
+        }
+        return shuma;
+    }
     public static void main(String args[]){
-        int nr1 = 5;
-        int nr2 = 3;
-        int nr3 = 2;
-        int shuma;
+        int nr = 532;
 
-        System.out.println("Numri i pare eshte: " + nr1);
-        System.out.println("Numri i dyte eshte: " + nr2);
-        System.out.println("Numri i tret eshte: " + nr3);
+        System.out.println("Numri eshte: " + nr);
 
-        shuma = nr1 + nr2 + nr3;
+        int shuma = mbledhja(nr);
 
-        System.out.println("Shuma e tre numrave eshte: " + shuma);
+        System.out.println("Shuma perfundimtare eshte: " + shuma);
     }
 }
